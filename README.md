@@ -4,7 +4,8 @@ An open-source portfolio project that helps job seekers discover opportunities, 
 
 > **Human-in-the-loop by design:** this starter project does not scrape LinkedIn/Indeed, bypass CAPTCHAs, or silently submit applications. Import jobs from permitted sources or add them manually. Review every generated document and application answer. Final submission remains a user action.
 
-<img width="1353" height="493" alt="image" src="https://github.com/user-attachments/assets/90278cbd-c010-4fc3-915f-0b42e61bc7b5" />
+<img width="1357" height="452" alt="image" src="https://github.com/user-attachments/assets/7d00fab2-e50c-4e96-b154-f83a68619da0" />
+
 
 
 ## Features

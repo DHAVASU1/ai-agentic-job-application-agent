@@ -1,0 +1,4 @@
+company,role,location,job_url,description,source
+Google,Data Engineer,Pune,https://careers.google.com/,"Build reliable data pipelines using SQL Python Spark cloud data platforms and data quality practices.",Sample
+Amazon,Generative AI Data Engineer,Bengaluru,https://amazon.jobs/,"Develop data platforms for generative AI applications using Python SQL AWS ETL orchestration vector search and LLM evaluation.",Sample
+Microsoft,AI Data Platform Engineer,Hyderabad,https://jobs.careers.microsoft.com/,"Design scalable data services with Python SQL Azure Databricks Spark governance and machine learning pipelines.",Sample
